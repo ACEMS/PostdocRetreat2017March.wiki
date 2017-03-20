@@ -40,13 +40,13 @@ All participants are expected to give an oral presentation about their research.
 
 10:45am	Break   
 11:00am	ACEMS Discussion	Peter Taylor   
->Postdoc involvement in the ACEMS Review    
+>Postdoc involvement in the ACEMS Review      
   
 11:45pm	Professional Development Activity	Jessie Roberts   
 >Research translation: who, how and why   
 
 12:15pm	Professional Development Activity	Tim Macuga   
->Media & Communication   
+>Media & Communication      
 
 1:15pm	Lunch   
 2:00pm	Research Presentations (5)	Chair: Ross McVinish   
@@ -55,7 +55,7 @@ All participants are expected to give an oral presentation about their research.
 
 3:45pm	Break   
 4:00pm	Professional Development Activity	Jessie Roberts   
->Engaging with Industry   
+>Engaging with Industry      
 
 5:00pm	Social discussion over drinks    
 7:00pm	Workshop Dinner – city location	Social activity: Sam Clifford   
@@ -63,6 +63,7 @@ All participants are expected to give an oral presentation about their research.
 ## Day 3
 8:30am	ACEMS Discussion    
 >Negotiating ACEMS Admin    
+ 
 9:00am	Research Presentations (5)	Chair: Ye Chen
 10:00am	Research Discussion Groups	
 >Creating and maintaining connections   
