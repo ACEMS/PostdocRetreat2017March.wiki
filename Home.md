@@ -13,19 +13,19 @@ All participants are expected to give an oral presentation about their research.
 
 ## Day 1
 
-12:00 Registration & Lunch 
-12:30 Workshop Opening and Introductions (ACEMS Director, Peter Taylor) 
-> ACEMS Research Overview & Group Discussion
-> Where are we at, where are we going, and how can we get there? 
-1:30 Research Presentation (5) Chair: Boris Beranger
-2:30 Break 
-2:45 Research Presentations (5) Chaire: Boris Beranger
-3:45 Research Discussion Groups 
-> Aiming high: Pursuing world quality research under the ACEMS Research Themes
-4:30 Professional Development Activity Peter Taylor/Jessie Roberts 
->Career pathways post-ACEMS
-5:30pm	Social discussion over drinks
-6:30pm	Workshop Dinner – BBQ at UQ	Speaker: Peter Taylor 
+12:00 Registration & Lunch    
+12:30 Workshop Opening and Introductions (ACEMS Director, Peter Taylor)    
+> ACEMS Research Overview & Group Discussion   
+> Where are we at, where are we going, and how can we get there?    
+1:30 Research Presentation (5) Chair: Boris Beranger   
+2:30 Break    
+2:45 Research Presentations (5) Chaire: Jesper Ipsen       
+3:45 Research Discussion Groups       
+> Aiming high: Pursuing world quality research under the ACEMS Research Themes   
+4:30 Professional Development Activity Peter Taylor/Jessie Roberts    
+>Career pathways post-ACEMS   
+5:30pm	Social discussion over drinks   
+6:30pm	Workshop Dinner – BBQ at UQ	Speaker: Peter Taylor    
 
 ## Day 2
 8.30am	ACEMS Discussion	Peter Taylor
