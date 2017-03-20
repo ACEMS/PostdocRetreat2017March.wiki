@@ -14,9 +14,10 @@ All participants are expected to give an oral presentation about their research.
 ## Day 1
 
 12:00 Registration & Lunch    
-12:30 Workshop Opening and Introductions (ACEMS Director, Peter Taylor)    
-> ACEMS Research Overview & Group Discussion   
-> Where are we at, where are we going, and how can we get there?    
+12:30 Workshop Opening and Introductions (ACEMS Director, Peter Taylor)       
+> ACEMS Research Overview & Group Discussion      
+> Where are we at, where are we going, and how can we get there? 
+            
 1:30 Research Presentation (5) Chair: Boris Beranger   
 2:30 Break    
 2:45 Research Presentations (5) Chaire: Jesper Ipsen       
