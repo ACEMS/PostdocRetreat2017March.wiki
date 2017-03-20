@@ -77,10 +77,12 @@ All participants are expected to give an oral presentation about their research.
 12:45pm	Lunch   
 1:30pm	Research Presentations (5)	Chair: Silvio Tarca   
 2:30am	Research Discussion Groups   	
->Postdoc Research Plan   
+>Postdoc Research Plan     
+ 
 3:15pm	Break   
 3:30pm	Professional Development Activity	Brendan van Rooyen   
->Postdoc Professional Development Program   
+>Postdoc Professional Development Program    
+  
 4:15pm 	Closing Discussion	Kerrie Mengersen   
 >Going forward   
 
