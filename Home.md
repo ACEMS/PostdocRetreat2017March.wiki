@@ -61,25 +61,29 @@ All participants are expected to give an oral presentation about their research.
 7:00pm	Workshop Dinner – city location	Social activity: Sam Clifford   
 
 ## Day 3
-8.30am	ACEMS Discussion	Claudia Deasy
-	Negotiating ACEMS Admin
-9.00am	Research Presentations (5)	Chair: Ye Chen
-10.00am	Research Discussion Groups	
- 	Creating and maintaining connections
-10.45am	Break
-11.00am	Professional Development Activity 	Kevin Burrage
- 	Postdoc Mentoring Program
-12.00pm	ACEMS Discussion	D/Director, Kerrie Mengersen
-	Postdoc concerns, challenges and opportunities
-12.45pm	Lunch
-1.30pm	Research Presentations (5)	Chair: Silvio Tarca
-2.30am	Research Discussion Groups	
- 	Postdoc Research Plan
-3.15pm	Break
-3.30pm	Professional Development Activity	Brendan van Roonen
-	Postdoc Professional Development Program
-4.15pm 	Closing Discussion	Kerrie Mengersen
- 	Going forward
-4.45pm	Workshop Close
+8:30am	ACEMS Discussion    
+>Negotiating ACEMS Admin    
+9:00am	Research Presentations (5)	Chair: Ye Chen
+10:00am	Research Discussion Groups	
+>Creating and maintaining connections   
+
+10:45am	Break   
+11:00am	Professional Development Activity 	Kevin Burrage   
+>Postdoc Mentoring Program   
+
+12:00pm	ACEMS Discussion	D/Director, Kerrie Mengersen   
+>Postdoc concerns, challenges and opportunities   
+
+12:45pm	Lunch   
+1:30pm	Research Presentations (5)	Chair: Silvio Tarca   
+2:30am	Research Discussion Groups   	
+>Postdoc Research Plan   
+3:15pm	Break   
+3:30pm	Professional Development Activity	Brendan van Rooyen   
+>Postdoc Professional Development Program   
+4:15pm 	Closing Discussion	Kerrie Mengersen   
+>Going forward   
+
+4:45pm	Workshop Close
 
 
