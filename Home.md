@@ -2,18 +2,16 @@ Welcome to the PostdocRetreat2017 wiki!
 
 Below is the workshops program. See the Issues page to contribute to discussions generated at the retreat. 
 
-## header test
 
-ACEMS POSTDOC AND RESEARCH ASSOCIATE WORKSHOP
+# ACEMS POSTDOC AND RESEARCH ASSOCIATE WORKSHOP
 20-23rd MARCH 2017, UNIVERSITY OF QUEENSLAND
-WORKSHOP PROGRAM
 
-
+# WORKSHOP PROGRAM
 
 Oral Presentations: 
 All participants are expected to give an oral presentation about their research. This should be no more than 10 minutes long and can optionally include slides. The presentation should include an introduction to you, (the presenter), an overview of your research topic, some technical details about your work (remembering you will be speaking to an engaged, mathematically literate but quite diverse audience), and an open problem that you are still aiming to solve. (Perhaps someone might like to join you in trying to solve it!)
 
-##Day 1
+## Day 1
 12 noon Registration and lunch	
 12.30pm	Workshop Opening and Introductions (ACEMS Director, Peter Taylor)
 	ACEMS Research Overview & Group Discussion	
@@ -28,7 +26,7 @@ All participants are expected to give an oral presentation about their research.
 5.30pm	Social discussion over drinks
 6.30pm	Workshop Dinner – BBQ at UQ	Speaker: Peter Taylor 
 
-##Day 2
+## Day 2
 8.30am	ACEMS Discussion	Peter Taylor
 	Measuring research impact
 9.00am	Research Presentations (5)	Chair: Brodie Lawson 
@@ -51,7 +49,7 @@ All participants are expected to give an oral presentation about their research.
 5.00pm	Social discussion over drinks
 7.00pm	Workshop Dinner – city location	Social activity: Sam Clifford
 
-##Day 3
+## Day 3
 8.30am	ACEMS Discussion	Claudia Deasy
 	Negotiating ACEMS Admin
 9.00am	Research Presentations (5)	Chair: Ye Chen
